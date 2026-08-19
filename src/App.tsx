@@ -14,7 +14,7 @@ import MentionsLegales from './pages/MentionsLegales'
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
       <Header />
       <main>
